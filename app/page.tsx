@@ -71,7 +71,7 @@ export default function Home() {
               {/* PDF Embed */}
               <div className="flex justify-center">
                 <iframe
-                  src="../cv/Dimas_Priyandi_Resume.pdf"
+                  src="https://drive.google.com/file/d/15VpQ_snJNuYpJbB8IS6lCzdhw2xvDW-n/preview"
                   className="w-full h-96 border border-gray-700 rounded-lg"
                   title="CV Preview"
                 ></iframe>
