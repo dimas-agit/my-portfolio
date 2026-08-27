@@ -14,6 +14,12 @@ export default function Portfolio() {
             image: '/images/samoedra_logo.png',
             stack: 'Next JS, React, Tailwind CSS, Node.js, MongoDB',
             link: 'https://samoedra-daily-task.vercel.app'
+        },
+        {
+            title :"Project Tracker & Team Project",
+            description:"Tracking project & manage task easy for us",
+            stack:"Next JS, React, Tailwind CSS,MongoDB",
+            link:"https://teamproject-flame.vercel.app"
         }
     ];
 
