@@ -19,7 +19,7 @@ export default function Portfolio() {
             title :"Project Tracker & Team Project",
             description:"Tracking project & manage task easy for us",
             stack:"Next JS, React, Tailwind CSS,MongoDB",
-            link:"https://teamproject-flame.vercel.app"
+            link:"https://teams-woad-two.vercel.app"
         }
     ];
 
